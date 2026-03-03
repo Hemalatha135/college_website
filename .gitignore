@@ -1,0 +1,38 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database (auto-generated)
+*.db
+*.sqlite
+*.sqlite3
+ptleecncet.db
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build and distribution
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+logs/
